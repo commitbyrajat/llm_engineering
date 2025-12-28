@@ -1,6 +1,7 @@
 import torch
 
 from _00_pytorch_fundamentals.linear_regression import LinearRegression
+from _00_pytorch_fundamentals.plotter import plot_predictions
 
 if __name__ == "__main__":
     print(torch.backends.mps.is_available())
@@ -23,11 +24,11 @@ if __name__ == "__main__":
 
     print(len(X_train), len(X_test), len(Y_train), len(Y_test))
 
-    # plot_predictions(X_train, Y_train, X_test, Y_test)
+    plot_predictions(X_train, Y_train, X_test, Y_test)
 
     torch.manual_seed(42)
     model_0 = LinearRegression()
-    # model_0.inference(X_train, Y_train, X_test, Y_test)
+    model_0.inference(X_train, Y_train, X_test, Y_test)
     model_0.training_loop(X_train, Y_train, X_test, Y_test)
 
     print("\nAnd the original values for weights and bias are:")

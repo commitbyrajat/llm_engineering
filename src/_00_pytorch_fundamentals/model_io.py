@@ -18,4 +18,8 @@ class ModelIO:
         torch.save(obj=model.state_dict(), f=self.MODEL_SAVE_PATH)
 
     def load(self) -> Any:
-        return torch.load(f=self.MODEL_SAVE_PATH)
+        path = Path(self.MODEL_SAVE_PATH)
+        if path.exists():
+            return torch.load(f=self.MODEL_SAVE_PATH)
+        else:
+            return None
