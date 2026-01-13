@@ -2,7 +2,7 @@ import torch
 from torch import nn
 
 from _00_pytorch_fundamentals.model_io import ModelIO
-from _00_pytorch_fundamentals.plotter import plot_predictions, plot_losses
+from _00_pytorch_fundamentals.plotter import plot_losses, plot_predictions
 
 
 class LinearRegression(nn.Module):
